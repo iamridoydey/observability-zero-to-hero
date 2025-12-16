@@ -14,7 +14,7 @@ spec:
       path: /metrics
   selector:
     matchLabels:
-      app: a-service
+      app: instrument-service-a-deployment
   namespaceSelector:
     matchNames:
       - dev

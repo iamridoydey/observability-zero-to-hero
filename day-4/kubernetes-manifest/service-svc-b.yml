@@ -12,5 +12,5 @@ spec:
     protocol: TCP
     targetPort: 3002
   selector:
-    app: service-b-deployment
+    app: instrument-service-b-deployment
 

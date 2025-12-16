@@ -2,22 +2,22 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   labels:
-    app: service-a-deployment
+    app: instrument-service-a-deployment
     # run: service-a-deployment
-  name: service-a-deployment
+  name: instrument-service-a-deployment
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: service-a-deployment
+      app: instrument-service-a-deployment
   template:
     metadata:
       labels:
-        app: service-a-deployment
+        app: instrument-service-a-deployment
     spec:
       containers:
-      - image: abhishekf5/demoservice-a:v
-        name: service-a
+      - image: iamridoydey/instrument-service-a
+        name: instrument-service-a
         imagePullPolicy: Always
         ports:
         - containerPort: 3001
